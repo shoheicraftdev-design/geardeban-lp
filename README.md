@@ -38,6 +38,8 @@ Sodato LP（`sodato-lp`）・えも日LP（`emo-diary-lp`）と同じく、**匿
 | ファイル | 元 |
 | :--- | :--- |
 | `shot-camp-photos.png` | **2026-11-03** アプリ側 `docs/appstore/screenshots/v2.2/iphone-6.3-1206x2622/07_camp-photos.png`（v2.2 掲載用・写真は v2.1 と同じ素材）を長辺640pxへ縮小 |
+| `shot-checklist.png` | **2026-12-02** アプリ側 `docs/appstore/screenshots/v2.3/iphone-6.3-1206x2622/08_camp-checklist.png`（v2.3 掲載用・写真なしのデモデータ）を長辺640pxへ縮小 |
+| `shot-label.png` | **2026-12-02** アプリ側 `docs/appstore/screenshots/v2.3/iphone-6.3-1206x2622/09_gear-label.png`（v2.3 掲載用）を長辺640pxへ縮小 |
 | `shot-scene-photos.png` | **2026-10-23** アプリ側 `docs/appstore/screenshots/v2.1/iphone-6.3-1206x2622/06_scene-photos.png`（v2.1 掲載用・CEO 提供の写真をロゴと人が写らないよう切り抜いて撮影）を長辺640pxへ縮小 |
 | `shot-add.png` | **2026-10-05 LP用に撮影**（v1.2・ギアを追加・代表写真にランタン） |
 | `shot-usage.png` | v2.0 `01_gear-usage.png`（6.9" から長辺640px・持って行ったギアを記録・念のため／出番なし） |
