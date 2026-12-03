@@ -14,11 +14,11 @@ Sodato LP（`sodato-lp`）・えも日LP（`emo-diary-lp`）と同じく、**匿
 
 ## 内容の版
 
-**v2.2（2026-11-03 App Store 公開・現行版）に合わせて更新。** 全キャンプ横断のキャンプ写真ページを No.06 として節を新設し（消耗品は No.07、2列の節は No.08—No.09）、No.04 の写真の一文にピンチでの拡大・縮小を足した。v2.1 では出番写真ページ（No.05）、v2.0 では「忘れた」・写真の左右送り・消耗品タブを足している。
+**v2.3（2026-12-03 App Store 公開・現行版）に合わせて更新。** 積載リストと出発前のチェックリストを No.08、ギアに貼る QR ラベルを No.09 として節を新設した（2列の節は No.10—No.11）。v2.2 ではキャンプ写真ページ（No.06）とピンチでの拡大・縮小、v2.1 では出番写真ページ（No.05）、v2.0 では「忘れた」・写真の左右送り・消耗品タブを足している。
 文言の正本: **この LP 自身**。ASC の説明文と揃えなくてよい（2026-10-05 CEO 決裁・全製品）。機能の事実関係はアプリ側を参照し、下の「文言のルール」の禁止事項は引き続き守る。機能の参照先:
-`camp-gear-log/docs/appstore/v2.0-store-listing.md`・`docs/appstore/ver-2.1-submission.md`・`docs/appstore/ver-2.2-submission.md`・`docs/01_product_vision.md`。
+`camp-gear-log/docs/appstore/v2.0-store-listing.md`・`docs/appstore/ver-2.1-submission.md`・`docs/appstore/ver-2.2-submission.md`・`docs/appstore/ver-2.3-submission.md`・`docs/01_product_vision.md`。
 
-経緯: v1.0 で作成 → 2026-08-24 に v1.1 へ差し替え → 2026-09-28 に v1.2 へ更新 → 2026-10-11 に v2.0 へ更新 → 2026-10-23 に v2.1 へ更新 → 2026-11-03 に v2.2 へ更新。
+経緯: v1.0 で作成 → 2026-08-24 に v1.1 へ差し替え → 2026-09-28 に v1.2 へ更新 → 2026-10-11 に v2.0 へ更新 → 2026-10-23 に v2.1 へ更新 → 2026-11-03 に v2.2 へ更新 → 2026-12-03 に v2.3 へ更新。
 
 ## 素材
 
