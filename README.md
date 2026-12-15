@@ -22,7 +22,7 @@ Sodato LP（`sodato-lp`）・えも日LP（`emo-diary-lp`）と同じく、**匿
 
 ## 素材
 
-`shot-history` / `shot-add` / `shot-camp` / `shot-master-edit` は v1.2 以前の撮影で、タブバーが3タブのまま（v2.0 は4タブ）。撮り直すときは CEO 提供の写真入りで撮る。
+`shot-add` / `shot-master-edit` は v1.2 以前の撮影で、タブバーが3タブのまま（v2.0 は4タブ）。撮り直すときは CEO 提供の写真入りで撮る。`shot-history` / `shot-camp` は v2.5 の掲載用画面（写真は Pexels。出どころはアプリ側 `docs/appstore/screenshots/next-impact/README.md`）。
 
 `images/` のスクリーンショットは、アプリ側リポジトリ `camp-gear-log` の
 `docs/appstore/screenshots/v1.1/iphone-6.5-1284x2778/`（v1.1 掲載用）を長辺640pxへ縮小したもの。
@@ -43,10 +43,10 @@ Sodato LP（`sodato-lp`）・えも日LP（`emo-diary-lp`）と同じく、**匿
 | `shot-scene-photos.png` | **2026-10-23** アプリ側 `docs/appstore/screenshots/v2.1/iphone-6.3-1206x2622/06_scene-photos.png`（v2.1 掲載用・CEO 提供の写真をロゴと人が写らないよう切り抜いて撮影）を長辺640pxへ縮小 |
 | `shot-add.png` | **2026-10-05 LP用に撮影**（v1.2・ギアを追加・代表写真にランタン） |
 | `shot-usage.png` | v2.0 `01_gear-usage.png`（6.9" から長辺640px・持って行ったギアを記録・念のため／出番なし） |
-| `shot-history.png` | **2026-10-05 LP用に撮影**（v1.2・ギア詳細・使用履歴・代表写真にファミリーテント） |
+| `shot-history.png` | **2026-12-16** アプリ側 `docs/appstore/screenshots/next-impact/source/screens/02_gear-history.png`（v2.5 掲載用・ギアの見る画面・使用履歴タブ）を長辺640pxへ縮小 |
 | `shot-category.png` | v2.0 `03_gear-list-category.png`（6.9" から長辺640px・カテゴリ単位表示・手放したバッジ） |
 | `shot-consumable.png` | v2.0 `05_consumable-list.png`（6.9" から長辺640px・消耗品タブ） |
-| `shot-camp.png` | **2026-10-05 LP用に撮影**（v1.2・キャンプの詳細・写真1枚） |
+| `shot-camp.png` | **2026-12-16** アプリ側 `docs/appstore/screenshots/next-impact/source/screens/04_camp-detail.png`（v2.5 掲載用・キャンプの見る画面・ギアタブ）を長辺640pxへ縮小 |
 | `shot-master-edit.png` | v1.1 `05_master-edit.png`（マスタ編集・カテゴリ追加/並び替え） |
 
 ## 文言のルール（アプリ側 `docs/appstore/v1-store-listing.md` の禁止事項を継承）
